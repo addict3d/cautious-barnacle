@@ -69,7 +69,6 @@ with final.pkgs.lib; let
     # ^ language support
 
     # navigation/editing enhancement plugins
-<<<<<<< HEAD
     # vim-unimpaired # predefined ] and [ navigation keymaps | https://github.com/tpope/vim-unimpaired/
     # nvim-surround # https://github.com/kylechui/nvim-surround/
     # nvim-treesitter-textobjects # https://github.com/nvim-treesitter/nvim-treesitter-textobjects/
